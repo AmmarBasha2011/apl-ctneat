@@ -1,0 +1,20 @@
+{
+  "name": "ctneat",
+  "package": "ct-neat-python",
+  "version": "1.0.0",
+  "title": "مكتبة ctneat للغة APL",
+  "description": "مكتبة ctneat للغة APL. كلمات عربية للغة APL تلف حزمة ctneat.",
+  "entry": "ctneat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ct-neat-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ctneat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ctneat"
+}
